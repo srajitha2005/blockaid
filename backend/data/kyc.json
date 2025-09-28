@@ -1,0 +1,9 @@
+[
+  { "bId": 1, "name": "Ravi Kumar",     "family_income": 2000,  "caste": "SC",      "family_members": 6, "wallet": "0x0555e2CDe1883334De2Bc4Da7dB5d5A9594280a5" },
+  { "bId": 2, "name": "Anita Sharma",   "family_income": 15000, "caste": "General", "family_members": 4, "wallet": "0xE7022f529cC57b2E579c700A3831BdeeCD64cd7F" },
+  { "bId": 3, "name": "Mohammed Iqbal", "family_income": 5000,  "caste": "OBC",     "family_members": 7, "wallet": "0xffA6533D3cc67FA6FC0C9832B59EE5560B240B2B" },
+  { "bId": 4, "name": "Lakshmi Devi",   "family_income": 1200,  "caste": "SC",      "family_members": 5, "wallet": "0xacB8AD5c08735FF4497D2224d80a4A66955A5D4E" },
+  { "bId": 5, "name": "Kiran Patel",    "family_income": 25000, "caste": "General", "family_members": 3, "wallet": "0xbe10F268A7E9176D3750082A3789c3cb3a775Efa" },
+  { "bId": 6, "name": "Sunita Rani",    "family_income": 3000,  "caste": "ST",      "family_members": 8, "wallet": "0x551316193603D2622ec7f02271a78cC6cf7cB703" },
+  { "bId": 7, "name": "Rajesh Gupta",   "family_income": 8000,  "caste": "OBC",     "family_members": 6, "wallet": "0x8b6Ef49D5dB9BACc9579896e523273c3Dc9219f6" }
+]
